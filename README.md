@@ -7,9 +7,8 @@ CNNs(Convolution Neural Networks) in real time.
 
 ## Authors
 
-- [@daspinaki](https://www.github.com/daspinaki)
-- [@singlaaditya999](https://www.github.com/singlaaditya999)
-- [@shivamjha1947](https://www.github.com/shivamjha1947)
+- [@Abhyudaya95](https://github.com/Abhyudaya95)
+- [@siddharthjhajee](https://github.com/siddharthjhajee)
 
 
 ## Screenshots
